@@ -1,0 +1,3 @@
+date,entry_time,exit_time,nifty_spot,nifty_return_pct,atm,expiry,bull_a_pnl,bull_b_pnl,bear_pnl,total_pnl,return_pct,mae,mfe,bull_a_entry,bull_a_exit,bull_a_slippage,bull_b_entry,bull_b_exit,bull_b_slippage,bear_entry,bear_exit,bear_slippage,margin_used
+2026-06-24,10:12:10,09:29:14,0,,,,3701,4800,-4249,4253,4.25,0,4256,281.65/157.35,465.00/291.35,,359.95/157.35,557.95/291.35,,109.85/48.00,212.90/94.40,,
+2026-06-29,09:43:40,15:05:45,24079.4,,24100,2026-06-30,-10121,-13279,2370,-21030,-21.03,-8486,0,215.00/79.75,0.55/0.25,,300.80/79.75,44.25/0.25,,40.10/8.50,0.20/0.20,,

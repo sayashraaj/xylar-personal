@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-06-30T15:05:56.829314",
+  "action": "enter",
+  "orders": [
+    {
+      "strategy": "Bull_Call_A",
+      "side": "BUY",
+      "opt_type": "CE",
+      "strike": 23650,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44594",
+      "entry_price": 331.8
+    },
+    {
+      "strategy": "Bull_Call_A",
+      "side": "SELL",
+      "opt_type": "CE",
+      "strike": 23850,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44614",
+      "entry_price": 202.55
+    },
+    {
+      "strategy": "Bull_Call_B",
+      "side": "BUY",
+      "opt_type": "CE",
+      "strike": 23550,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44590",
+      "entry_price": 410.6
+    },
+    {
+      "strategy": "Bull_Call_B",
+      "side": "SELL",
+      "opt_type": "CE",
+      "strike": 23850,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44614",
+      "entry_price": 202.55
+    },
+    {
+      "strategy": "Bear_Call",
+      "side": "SELL",
+      "opt_type": "CE",
+      "strike": 23950,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44618",
+      "entry_price": 151.7
+    },
+    {
+      "strategy": "Bear_Call",
+      "side": "BUY",
+      "opt_type": "CE",
+      "strike": 24150,
+      "expiry": "2026-07-07",
+      "lots": 1,
+      "quantity": 75,
+      "security_id": "44635",
+      "entry_price": 77.25
+    }
+  ],
+  "spot": 23835.4,
+  "atm": 23850,
+  "expiry": "2026-07-07",
+  "excursion": {
+    "mae": 0,
+    "mfe": 0,
+    "samples": []
+  }
+}
